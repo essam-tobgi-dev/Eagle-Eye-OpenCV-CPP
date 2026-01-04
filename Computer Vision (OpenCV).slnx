@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Computer Vision (OpenCV)/Computer Vision (OpenCV).vcxproj" Id="f08db297-8c73-43fa-92f5-d41183a3c084" />
+</Solution>
